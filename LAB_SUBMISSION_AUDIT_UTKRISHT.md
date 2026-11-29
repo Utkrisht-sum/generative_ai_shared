@@ -1,5 +1,12 @@
 # Submission names and locations — Utkrisht Suman
 
+**Publication update — 29 November 2026:** the existing course PR #162 now
+includes Lab 7 (patent), Lab 8 (QLoRA) and Lab 9 (Gradio), plus the labelled
+four-page patent draft. Only their heading/status markdown changed; all 62
+saved executed code cells and notebook metadata match the earlier audited run.
+The patent and QLoRA saved-result verifiers pass. Unfinished human evaluations
+and screenshot evidence were left pending at the student's request.
+
 Checked **10 November 2026 (India)**. All **12 submission notebooks** are uploaded
 in the fork's review branch, with matching remote file hashes. They represent ten
 lab topics; the patent project has separate weight, experiment and final files.
@@ -38,11 +45,11 @@ is preserved.
 | Lab 5 | [Text to BERT](module2/labs/submissions/lab5/A24ARIU0001_TEXT_TO_BERT_LAB_UTKRISHT_SUMAN.ipynb) | Course PR #127 closed, unmerged |
 | Optional U-Net | [Pet segmentation](module1/labs/submissions/optional/A24ARIU0001_UNET_PET_SEGMENTATION_LAB_UTKRISHT_SUMAN.ipynb) | Public Kaggle notebook; course PR #162 open, unmerged |
 | GPT-2 | [Recipe fine-tuning](module3/labs/gpt2_lora_recipes/A24ARIU0001_GPT2_LORA_RECIPES_LAB_UTKRISHT_SUMAN.ipynb) | Course PR #160 closed, unmerged |
-| Gradio | [Chatbot](module3/labs/gradio_chatbot/A24ARIU0001_GRADIO_CHATBOT_LAB_UTKRISHT_SUMAN.ipynb) | Automated outputs uploaded; partner session pending in draft PR #2 |
-| QLoRA | [DialogSum](module3/labs/qlora/A24ARIU0001_QLORA_DIALOGSUM_LAB_UTKRISHT_SUMAN.ipynb) | Training/automatic evaluation uploaded; six human ratings pending |
+| Lab 9: Gradio | [Chatbot](module3/labs/gradio_chatbot/A24ARIU0001_GRADIO_CHATBOT_LAB_UTKRISHT_SUMAN.ipynb) | Course PR #162 open; partner session pending |
+| Lab 8: QLoRA | [DialogSum](module3/labs/qlora/A24ARIU0001_QLORA_DIALOGSUM_LAB_UTKRISHT_SUMAN.ipynb) | Course PR #162 open; six human ratings pending |
 | Patent preparation | [Offline weights](module3/labs/patent_phrase_matching/A24ARIU0001_PATENT_DOWNLOAD_WEIGHTS_LAB_UTKRISHT_SUMAN.ipynb) | Input preparation, not a separate final deliverable |
 | Patent experiments | [Controlled experiments](module3/labs/patent_phrase_matching/A24ARIU0001_PATENT_EXPERIMENTS_LAB_UTKRISHT_SUMAN.ipynb) | Public Kaggle experiment evidence |
-| Patent final | [Offline final](module3/labs/patent_phrase_matching/A24ARIU0001_PATENT_FINAL_LAB_UTKRISHT_SUMAN.ipynb) | Kaggle entry complete; screenshot/course upload pending |
+| Lab 7: Patent final | [Offline final](module3/labs/patent_phrase_matching/A24ARIU0001_PATENT_FINAL_LAB_UTKRISHT_SUMAN.ipynb) | Course PR #162 open; Kaggle entry complete; screenshot/platform upload pending |
 
 The [machine-readable manifest](LAB_SUBMISSION_MANIFEST_UTKRISHT.json) lists each
 filename, path, current hash and pinned GitHub URL. It also retains the original
@@ -91,7 +98,8 @@ or reopened. Earlier API attempts to create the completed-labs PR failed with
 The [clean VAE/GAN/attention/U-Net branch](https://github.com/bk-anupam/generative_ai_shared/compare/master...Utkrisht-sum:generative_ai_shared:a24ariu0001-completed-lab-submissions?expand=1)
 now has existing [course PR #162](https://github.com/bk-anupam/generative_ai_shared/pull/162),
 opened on 11 November. Its branch was updated with the edited writeups, and its
-diff contains only the four executed notebooks. Supporting result files remain
+diff originally contained four executed notebooks. On 29 November it was
+extended with the three Labs 7–9 notebooks and patent draft PDF. Supporting result files remain
 on fork master. The PR is open and unmerged; a title/description update was
 rejected with `Resource not accessible by integration` (HTTP 403).
 All four notebooks on that
